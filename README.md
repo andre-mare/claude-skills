@@ -24,7 +24,7 @@ claude plugin marketplace add andre-mare/claude-skills
 
 | Plugin      | Skills                          |
 | ----------- | ------------------------------- |
-| `bucket-01` | `skill-1-1` to `skill-1-6`      |
+| `bucket-01` | `skill-1-1` to `skill-1-7`      |
 
 ```
 /plugin install bucket-01@claude-skills
@@ -48,9 +48,11 @@ Call a skill by name:
 /bucket-01:skill-1-5 json         → message as JSON
 /bucket-01:skill-1-6 text         → runs scripts/text.sh
 /bucket-01:skill-1-6 json         → runs scripts/json.sh
+/bucket-01:skill-1-7 hello French → French: Bonjour
+/bucket-01:skill-1-7 goodbye      → table from references/goodbye.md
 ```
 
-`skill-1-2` to `skill-1-6` set `disable-model-invocation: true`, so they only run when you call them. Claude may also use `skill-1-1` on its own when you mention it.
+`skill-1-2` to `skill-1-7` set `disable-model-invocation: true`, so they only run when you call them. Claude may also use `skill-1-1` on its own when you mention it.
 
 Plugin skills are named `<plugin>:<skill>`. You can usually leave off the plugin prefix (`/skill-1-3`) as long as no other skill has the same name.
 
