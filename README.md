@@ -22,9 +22,9 @@ claude plugin marketplace add andre-mare/claude-skills
 
 ### 2. Install a plugin
 
-| Plugin      | Skills                                             |
-| ----------- | -------------------------------------------------- |
-| `bucket-01` | `skill-1-1`, `skill-1-2`, `skill-1-3`, `skill-1-4` |
+| Plugin      | Skills                          |
+| ----------- | ------------------------------- |
+| `bucket-01` | `skill-1-1` to `skill-1-6`      |
 
 ```
 /plugin install bucket-01@claude-skills
@@ -44,9 +44,13 @@ Call a skill by name:
 /bucket-01:skill-1-3 Andre    → Hello Andre
 /bucket-01:skill-1-4 ascending    → Step 1, Step 2
 /bucket-01:skill-1-4 descending   → Step 2, Step 1
+/bucket-01:skill-1-5 text         → message as plain text
+/bucket-01:skill-1-5 json         → message as JSON
+/bucket-01:skill-1-6 text         → runs scripts/text.sh
+/bucket-01:skill-1-6 json         → runs scripts/json.sh
 ```
 
-`skill-1-2`, `skill-1-3` and `skill-1-4` set `disable-model-invocation: true`, so they only run when you call them. Claude may also use `skill-1-1` on its own when you mention it.
+`skill-1-2` to `skill-1-6` set `disable-model-invocation: true`, so they only run when you call them. Claude may also use `skill-1-1` on its own when you mention it.
 
 Plugin skills are named `<plugin>:<skill>`. You can usually leave off the plugin prefix (`/skill-1-3`) as long as no other skill has the same name.
 
