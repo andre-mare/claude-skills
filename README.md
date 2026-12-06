@@ -22,14 +22,12 @@ claude plugin marketplace add andre-mare/claude-skills
 
 ### 2. Install a plugin
 
-| Plugin      | Skills            |
-| ----------- | ----------------- |
-| `bucket-01` | `my-first-skill`  |
-| `bucket-02` | `my-second-skill` |
+| Plugin      | Skills                                             |
+| ----------- | -------------------------------------------------- |
+| `bucket-01` | `skill-1-1`, `skill-1-2`, `skill-1-3`, `skill-1-4` |
 
 ```
 /plugin install bucket-01@claude-skills
-/plugin install bucket-02@claude-skills
 ```
 
 You can also run `/plugin` with no arguments to browse and install from a menu.
@@ -38,14 +36,19 @@ Restart Claude Code after installing so the skills load.
 
 ### 3. Use a skill
 
-These skills set `disable-model-invocation: true`, so Claude won't trigger them on its own. Call them by name:
+Call a skill by name:
 
 ```
-/bucket-01:my-first-skill
-/bucket-02:my-second-skill
+/bucket-01:skill-1-1
+/bucket-01:skill-1-2
+/bucket-01:skill-1-3 Andre    → Hello Andre
+/bucket-01:skill-1-4 ascending    → Step 1, Step 2
+/bucket-01:skill-1-4 descending   → Step 2, Step 1
 ```
 
-Plugin skills are named `<plugin>:<skill>`. You can usually leave off the plugin prefix (`/my-first-skill`) as long as no other skill has the same name.
+`skill-1-2`, `skill-1-3` and `skill-1-4` set `disable-model-invocation: true`, so they only run when you call them. Claude may also use `skill-1-1` on its own when you mention it.
+
+Plugin skills are named `<plugin>:<skill>`. You can usually leave off the plugin prefix (`/skill-1-3`) as long as no other skill has the same name.
 
 ## Updating
 
@@ -61,7 +64,6 @@ Remove a plugin:
 
 ```
 /plugin uninstall bucket-01@claude-skills
-/plugin uninstall bucket-02@claude-skills
 ```
 
 To switch a plugin off but keep it installed, use `/plugin disable bucket-01@claude-skills` (and `/plugin enable` to switch it back on).
