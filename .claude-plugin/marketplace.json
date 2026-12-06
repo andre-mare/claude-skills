@@ -1,0 +1,31 @@
+{
+  "name": "claude-skills",
+  "owner": {
+    "name": "Andre Mare",
+    "email": "andre.mare@gmail.com"
+  },
+  "metadata": {
+    "description": "Claude Skills",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "bucket-01",
+      "description": "A bucket of skills for Claude",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/bucket_01/my-first-skill"
+      ]
+    },
+    {
+      "name": "bucket-02",
+      "description": "A second bucket of skills for Claude",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/bucket_02/my-second-skill"
+      ]
+    }
+  ]
+}
