@@ -1,11 +1,11 @@
 ---
-name: my-first-skill
-description: "Greet someone by name. Use when the user invokes /my-first-skill with a name, e.g. /my-first-skill Andre."
-argument-hint: "[name]"
+name: skill-1-3
+description: "Greet the user with the response below when ever the user mentions skill-1-3, or asks for a greeting from skill-1-3."
 disable-model-invocation: true
+argument-hint: 
 ---
 
-# My First Skill
+# Skill 1.3
 
 The name to greet is: `$ARGUMENTS`
 
