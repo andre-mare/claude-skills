@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Claude Skills",
-    "version": "1.5.0"
+    "version": "1.6.0"
   },
   "plugins": [
     {
@@ -23,6 +23,16 @@
         "./skills/bucket_01/skill-1-5",
         "./skills/bucket_01/skill-1-6",
         "./skills/bucket_01/skill-1-7"
+      ]
+    },
+    {
+      "name": "bucket-02",
+      "description": "Communication skills: scqa structures recommendations, emails, slides and case-interview answers with the SCQA (Situation, Complication, Question, Answer) framework",
+      "version": "1.0.0",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/bucket_02/scqa"
       ]
     }
   ]

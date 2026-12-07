@@ -30,6 +30,9 @@ Read only the chosen reference file. Do not use your own knowledge of other lang
 
 Add no other text.
 
+## Best Practices
+A quick way to decide where a file goes: if Claude needs to know something, put it in references/. If Claude needs to run something, put it in scripts/. If Claude needs to use something in what it produces, put it in assets/.
+
 # Reference
 - [Claude Code Skills Documentation](https://code.claude.com/docs/en/skills)
 - [Agents Skills](https://agentskills.io/home)

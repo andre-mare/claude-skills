@@ -22,6 +22,9 @@ Ignore upper/lower case. For any other format, reply with exactly `Unknown forma
 
 Read the chosen output file and reply with its contents exactly as written. For `json`, put it in a ```json code block. Add no other text.
 
+## Best Practices
+A quick way to decide where a file goes: if Claude needs to know something, put it in references/. If Claude needs to run something, put it in scripts/. If Claude needs to use something in what it produces, put it in assets/.
+
 # Reference
 - [Claude Code Skills Documentation](https://code.claude.com/docs/en/skills)
 - [Agents Skills](https://agentskills.io/home)
