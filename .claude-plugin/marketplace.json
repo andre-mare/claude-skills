@@ -1,12 +1,12 @@
 {
-  "name": "claude-skills",
+  "name": "enterprise-architecture-skills",
   "owner": {
     "name": "Andre Mare",
     "email": "andre.mare@gmail.com"
   },
   "metadata": {
-    "description": "Claude Skills",
-    "version": "1.6.0"
+    "description": "Enterprise Architecture Skills",
+    "version": "1.0.0"
   },
   "plugins": [
     {
